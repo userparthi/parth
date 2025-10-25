@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PrimeLand Estates</title>
+ <style>
+    * {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+header {
+  background-color: #1a1a1a;
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav a {
+  color: white;
+  margin-left: 1.5rem;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.hero {
+  background: url('https://source.unsplash.com/1600x600/?luxury,landscape') no-repeat center center/cover;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 2rem;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background-color: #27ae60;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+.listings {
+  padding: 3rem 2rem;
+  background-color: white;
+}
+
+.property-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: calc(33% - 1.5rem);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 2rem;
+}
+
+.card-content h3 {
+  margin-bottom: 1rem;
+}
+
+.about {
+  padding: 3rem 2rem;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.contact {
+  padding: 3rem 2rem;
+  background-color: #e8f5e9;
+}
+
+form {
+  max-width: 500px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input, textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #27ae60;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
+.info{
+    font-weight: bold;
+}
+
+ </style>
+</head>
+<body>
+  <header>
+    <div class="logo">🌿 PRIME PROPERTIES </div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#listings">Listings</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Discover Your Dream Land</h1>
+      <p>Premium plots in the most desirable locations across TamilNadu</p>
+      <a href="#listings" class="btn">Explore Lands</a>
+    </div>
+  </section>
+
+  <section id="listings" class="listings">
+    <h2>Featured Properties</h2>
+    <div class="property-grid" id="property-list">
+      <!-- JavaScript will populate this -->
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Why Choose PrimeLand?</h2>
+    <p>We specialize in connecting discerning buyers with premium land parcels across India. Whether you're looking for a serene retreat, a commercial investment, or a future home site, we offer verified listings, transparent pricing, and expert guidance every step of the way.</p>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2 style="color: red;">Contact Us</h2>
+    <p class="info"> Name : Parthibaraja M</p>
+    <p class="info"> Contact us : 9345651815 </p>
+    
+  </section>
+
+  <footer>
+    <p>&copy; 2025 PRIME PROPERTIES. All rights reserved.</p>
+  </footer>
+
+ <script>
+    const properties = [
+  {
+    title: "BHEL CITY ",
+    location: "Thirumayam, Pudukottai,TamilNadu ",
+    Area : "1.5-5 cent",
+    price: "₹3-3.5 lakhs / cent",
+    image: "land-1.jpg"
+  },
+  {
+    title: "SRI KRISHNA NAGAR",
+    location: "Chettinadu, Karaikudi ,TamilNadu",
+    Area : "2.5-5 cent",
+    price: "₹3.5 lakhs / cent" ,
+    image: "land-2.jpg"
+  },
+  {
+    title: "APJ NAGAR",
+    location: "Managiri, Karaikudi, TamilNadu",
+    Area : "1.70-5.5 cent",
+    price: "₹3.10-3.75 lakhs / cent",
+    image: "land-3.jpg"
+  },
+  {
+    title: "FARM LAND",
+    location: "Kallal, Karaikudi, TamilNadu",
+    Area : "30-87 cent",
+    price: "₹40,000-50,000 / cent",
+    image: "land-4.jpg"
+  },
+  {
+    title: "VS NAGAR",
+    location: "Thirumayam, Pudukottai,TamilNadu ",
+    Area : "3-4.5 cent",
+    price: "₹3.0 lakhs / cent",
+    image: "land-5.jpg"
+  },
+   {
+    title: "GOKUL NAGAR",
+    location: "Kallal, Karaikudi,TamilNadu ",
+    Area : "3-5 cent",
+    price: "₹1.25 lakhs / cent",
+    image: "land-6.jpg"
+  }
+
+];
+
+const propertyList = document.getElementById("property-list");
+
+properties.forEach((property) => {
+  const card = document.createElement("div");
+  card.className = "card";
+  card.innerHTML = `
+    <img src="${property.image}" alt="${property.title}" />
+    <div class="card-content">
+      <h3>${property.title}</h3>
+      <p><strong>Location:</strong> ${property.location}</p>
+      <p><strong>Area:</strong> ${property.Area}</p>
+      <p><strong>Price:</strong> ${property.price}</p>
+     
+    </div>
+  `;
+  propertyList.appendChild(card);
+});
+
+document.getElementById("contact-form").addEventListener("submit", function (e) {
+  e.preventDefault();
+  alert("Thank you for reaching out! Our team will contact you shortly.");
+  this.reset();
+});
+
+ </script>
+</body>
+</html>
